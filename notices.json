@@ -1,4 +1,31 @@
 {
   "version": 1,
-  "notices": []
+  "notices": [
+    {
+      "id": "hugging-face-russia-2026-12",
+      "expiresAt": "2027-01-07T00:00:00Z",
+      "text": {
+        "en": "Model downloads from Hugging Face may be intermittent in Russia.",
+        "pt-BR": "Os downloads de modelos pelo Hugging Face podem apresentar instabilidade na Rússia.",
+        "es": "En Rusia, las descargas de modelos desde Hugging Face pueden sufrir interrupciones.",
+        "ru": "В России при скачивании моделей с Hugging Face возможны перебои.",
+        "ja": "ロシアでは、Hugging Faceからのモデルのダウンロードが不安定になる場合があります。",
+        "zh": "在俄罗斯，从 Hugging Face 下载模型时可能会遇到连接不稳定的情况。",
+        "hi": "रूस में Hugging Face से मॉडल डाउनलोड करने में कभी-कभी दिक्कत हो सकती है।"
+      }
+    },
+    {
+      "id": "image-generation-next-update-2026-12",
+      "expiresAt": "2027-01-07T00:00:00Z",
+      "text": {
+        "en": "Image generation is planned to return in the next update.",
+        "pt-BR": "A geração de imagens está prevista para voltar na próxima atualização.",
+        "es": "Está previsto que la generación de imágenes vuelva en la próxima actualización.",
+        "ru": "Возвращение генерации изображений запланировано на следующее обновление.",
+        "ja": "次回のアップデートで画像生成機能が復活する予定です。",
+        "zh": "图像生成功能计划在下次更新中恢复。",
+        "hi": "अगले अपडेट में इमेज जनरेशन फिर से लाने की योजना है।"
+      }
+    }
+  ]
 }
